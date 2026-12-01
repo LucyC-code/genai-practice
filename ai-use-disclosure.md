@@ -42,7 +42,6 @@ Nothing is automatically published. Users must provide core details and confirm 
 
 Lucy supplied the peer feedback and requested a revision prompt, updated documentation, and checks before revising the reported results. She supplied the demo screen recording and recorded the spoken narration. AI assisted the implementation and evaluation as described above. The final reflection discusses the documented correction to the simulation claim without attributing undocumented coding or testing work to Lucy.
 
-Before submission, Lucy should confirm the first-person interpretation, the chosen course concepts and any additional personal implementation decisions. The disclosure distinguishes AI-assisted execution from independent student verification.
 
 ## Final-assignment addendum — November 30, 2026
 
