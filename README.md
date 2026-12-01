@@ -16,12 +16,6 @@ The final assignment presents the existing checkpoint prototype. No new features
 - [AI-use disclosure](ai-use-disclosure.md), including the final-assignment addendum
 - [Shared class slide deck](https://docs.google.com/presentation/d/1YesO2X2WDcXVxNWJ7is9wR9YFHJX4QGlXnkLyWfdr_8/edit?usp=drivesdk) — individual slide placement remains to be completed.
 
-### Supported sample input
-
-On **Submit**, use `Free boba and board games tomorrow at 7pm in Duncan 210.` For the historical regression, set original post time to October 30, 2026, 21:30 campus time; expected date is October 31. With no original timestamp, tomorrow is relative to submission time. These are synthetic examples; inspect or discard the draft rather than publish it as a real event.
-
-The existing narrated demo is approximately 2 minutes 49 seconds, within the final assignment's 2–5-minute requirement. Lucy supplied the screen recording and voice. It contains demonstration values, not independently verified organizer facts. The Drive link appears under **Demo Video** below. Confirm viewing access for Emelia Hughes and Samuel Huang and upload the same video file directly to Canvas alongside the public repository link.
-
 ## Try the prototype
 
 ### Project links
