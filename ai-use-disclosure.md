@@ -38,11 +38,18 @@ Ordinary announcements are sent to the existing external service for structured 
 
 Nothing is automatically published. Users must provide core details and confirm review against the original text. Unknown host, venue, end time and eligibility are not converted into confirmed facts. Raw input is page-memory-only in the app, but external provider/platform retention is outside its control. Private accounts are not connected. Human review can still be mistaken.
 
-## Student contributions — complete personally
+## Student contributions and review
 
-- **[Fill in: your own problem framing, research, design decisions and implementation contributions.]**
-- **[Fill in: what you accepted, changed, or rejected after reviewing this revision, with truthful examples.]**
-- **[Fill in: how you personally checked the app and documentation, and any course-required AI citation format.]**
-- **[Fill in: your final reflection and recording date after making the demo.]**
+Lucy supplied the peer feedback and requested a revision prompt, updated documentation, and checks before revising the reported results. She supplied the demo screen recording and recorded the spoken narration. AI assisted the implementation and evaluation as described above. The final reflection discusses the documented correction to the simulation claim without attributing undocumented coding or testing work to Lucy.
 
-No video is claimed to have been recorded or uploaded. Review this disclosure before submission.
+Before submission, Lucy should confirm the first-person interpretation, the chosen course concepts and any additional personal implementation decisions. The disclosure distinguishes AI-assisted execution from independent student verification.
+
+## Final-assignment addendum — November 30, 2026
+
+ChatGPT helped draft `prd-final.md`, `implementation-ethics.md`, the one-minute elevator pitch and slide content, and the README navigation for the final assignment. It read the current GitHub checkpoint documentation, including the recorded merge, regression results and browser follow-up, and distinguished that evidence from new testing. This final preparation did not rerun the application evaluation or add product features.
+
+Earlier in the workflow, ChatGPT helped turn peer feedback into a Replit revision request, performed the separately documented November 15 checks, and updated the README. Lucy supplied the screen recording and recorded the narration. ChatGPT drafted the narration script, edited video pacing and captions, aligned the uploaded audio, and normalized its volume. The completed checkpoint demo is approximately 2 minutes 49 seconds and uses Lucy's recorded voice.
+
+A concrete documented correction replaced the outdated simulation description with an evidence-based account of live model extraction and deterministic rules. A separate implementation correction replaced contradictory AI-generated date notes with deterministic explanations. These are recorded workflow corrections, not invented personal accounts of rejecting a suggestion. Lucy should review the first-person reflection and confirm its interpretation and course concepts before submission.
+
+The final write-up uses human-in-the-loop design and evidence-based evaluation as its two concept connections. Their correspondence to the course's exact terminology has not been independently checked. No new user review, interviews or performance results are claimed. Google Drive access and class-deck placement remain separate submission steps until verified.
